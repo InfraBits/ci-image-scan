@@ -6,7 +6,7 @@ SYFT_VERSION="1.57.2"
 # renovate: datasource=github-releases depName=anchore/grype
 GRYPE_VERSION="0.122.1"
 # renovate: datasource=github-releases depName=aquasecurity/trivy
-TRIVY_VERSION="0.76.2"
+TRIVY_VERSION="0.77.0"
 
 case "${RUNNER_ARCH}" in
   X64)   anchore_arch="amd64"; trivy_arch="64bit" ;;
